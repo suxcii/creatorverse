@@ -72,11 +72,13 @@ The following **optional** features are implemented:
 Here's a walkthrough of implemented required features:
 
 👉🏿 Add your recorded walkthrough GIF or video here.- Video
+## Video Walkthrough
 
-```html
-<img src="https://drive.google.com/file/d/1HQMGGlRgI7Opjb4ueKfeLQK6O3XLI-xh/view?usp=sharing" title="Video Walkthrough" width="" alt="Video Walkthrough" />
-```
+Here's a walkthrough of the implemented required features:
 
+[🎥 Watch the Creatorverse Video Walkthrough](https://drive.google.com/file/d/1HQMGGlRgI7Opjb4ueKfeLQK6O3XLI-xh/view?usp=sharing)
+
+Video recorded using the Windows Snipping Tool.
 
 
 <!-- Replace this with whatever GIF tool you used! -->
@@ -94,6 +96,12 @@ One of the main challenges while building Creatorverse was connecting the React 
 Another part of the project was organizing the app into reusable components and pages so that viewing, adding, editing, and deleting creators could each have their own functionality while still working together as one application.
 
 The project was also styled beyond the basic requirements with responsive creator cards, form layouts, loading states, error handling, and navigation between pages.
+
+
+### Image Credits
+
+The landing page image used in Creatorverse was sourced from [Pinterest](https://i.pinimg.com/736x/2c/71/8d/2c718d3124a66478a06d1c8fcfacd49e.jpg) and is used for educational purposes.
+
 
 ## License
 
