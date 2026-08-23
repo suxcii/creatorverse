@@ -77,6 +77,7 @@ The following **additional** features are implemented:
 
 ## Video Walkthrough
 
+<img width="1080" height="925" alt="image" src="https://github.com/user-attachments/assets/f4e7a8d5-fb80-4d13-b15c-e82c7ec68360" />
 Here's a walkthrough of the implemented required features:
 
 [🎥 Watch the Creatorverse Video Walkthrough](https://drive.google.com/file/d/1HQMGGlRgI7Opjb4ueKfeLQK6O3XLI-xh/view?usp=sharing)
