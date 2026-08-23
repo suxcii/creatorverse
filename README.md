@@ -1,16 +1,106 @@
-# React + Vite
+# WEB103 Prework - Creatorverse
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Submitted by: **Success Idemudia**
 
-Currently, two official plugins are available:
+About this web app: **Creatorverse is a React and Supabase app that allows users to discover and manage content creators they enjoy. Users can view creators, visit their social media pages, view individual creator details, add new creators, edit creator information, and delete creators.**
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Time spent: **10 hours**
 
-## React Compiler
+## Creatorverse User Flow
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```text
+                                       /
+                         ↓
+                  ┌─────────────┐
+                  │ CREATORVERSE│
+                  │             │
+                  │ View All    │
+                  │ Creators    │
+                  │             │
+                  │ Add Creator │
+                  └──────┬──────┘
+                         │
+              ┌──────────┴──────────┐
+              ↓                     ↓
+         /creators                 /add
+              ↓                     ↓
+       Creator Card              Add Form
+          │      │
+          │      └── Visit Creator
+          ↓
+     View Details
+          ↓
+     Edit Creator
+       │      │
+       ↓      ↓
+     Save    Delete
 
-## Expanding the ESLint configuration
+## Required Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+The following **required** functionality is completed:
+
+* [x] **A logical component structure in React is used to create the frontend of the app**
+* [x] **At least five content creators are displayed on the homepage of the app**
+* [x] **Each content creator item includes their name, a link to their channel/page, and a short description of their content**
+* [x] **API calls use the async/await design pattern**
+* [x] **Clicking on a content creator item takes the user to their details page, which includes their name, url, and description**
+* [x] **Each content creator has their own unique URL**
+* [x] **The user can edit a content creator to change their name, url, or description**
+* [x] **The user can delete a content creator**
+* [x] **The user can add a new content creator by entering a name, url, or description and then it is displayed on the homepage**
+
+## Optional Features
+
+The following **optional** features are implemented:
+
+* [x] Picocss is used to style HTML elements
+* [x] The content creator items are displayed in a creative format, like cards instead of a list
+* [x] An image of each content creator is shown on their content creator card
+
+## Additional Features
+
+* [x] Loading states are displayed while creator data is being retrieved
+* [x] Error messages are displayed when database operations fail
+* [x] A confirmation message is shown before deleting a creator
+* [x] Responsive styling is included for smaller screens
+* [x] Creator cards display a placeholder when an image is not provided
+* [x] Users can cancel Add and Edit actions and navigate back to previous pages
+* [x] Users can visit a creator's external social media page from the app
+
+## Video Walkthrough
+
+Here's a walkthrough of implemented required features:
+
+👉🏿 Add your recorded walkthrough GIF or video here.
+
+```html
+<img src="YOUR_GIF_URL_HERE" title="Video Walkthrough" width="" alt="Video Walkthrough" />
+```
+
+GIF created with **ScreenToGif**
+
+<!-- Replace this with whatever GIF tool you used! -->
+
+<!-- Recommended tools:
+ScreenToGif for Windows
+Kap for macOS
+peek for Linux
+-->
+
+## Notes
+
+One of the main challenges while building Creatorverse was connecting the React frontend to Supabase and making sure the database operations worked correctly across all CRUD features. I also had to troubleshoot the connection between the React app and the Supabase `creators` table before the creator data could be displayed correctly.
+
+Another part of the project was organizing the app into reusable components and pages so that viewing, adding, editing, and deleting creators could each have their own functionality while still working together as one application.
+
+The project was also styled beyond the basic requirements with responsive creator cards, form layouts, loading states, error handling, and navigation between pages.
+
+## License
+
+Copyright 2026 Success Idemudia
+
+Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at
+
+> http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License.
