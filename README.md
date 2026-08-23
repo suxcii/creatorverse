@@ -71,13 +71,13 @@ The following **optional** features are implemented:
 
 Here's a walkthrough of implemented required features:
 
-👉🏿 Add your recorded walkthrough GIF or video here.
+👉🏿 Add your recorded walkthrough GIF or video here.- Video
 
 ```html
-<img src="YOUR_GIF_URL_HERE" title="Video Walkthrough" width="" alt="Video Walkthrough" />
+<img src="https://drive.google.com/file/d/1HQMGGlRgI7Opjb4ueKfeLQK6O3XLI-xh/view?usp=sharing" title="Video Walkthrough" width="" alt="Video Walkthrough" />
 ```
 
-GIF created with **ScreenToGif**
+
 
 <!-- Replace this with whatever GIF tool you used! -->
 
