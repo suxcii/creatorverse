@@ -44,7 +44,7 @@ function AddCreator() {
       <nav>
         <ul>
           <li>
-            <Link to="/">← Back to Creators</Link>
+            <Link to="/creators">← Back to Creators</Link>
           </li>
         </ul>
       </nav>

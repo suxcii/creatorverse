@@ -42,7 +42,7 @@ function ViewCreator() {
         <div className="detail-card">
           <h1>Creator not found</h1>
 
-          <Link to="/" className="button primary-button">
+          <Link to="/creators" className="button primary-button">
             Back to Creators
           </Link>
         </div>
@@ -53,7 +53,7 @@ function ViewCreator() {
   return (
     <main className="page">
       <div className="detail-header">
-        <Link to="/" className="back-link">
+        <Link to="/creators" className="back-link">
           ← Back to Creators
         </Link>
       </div>
